@@ -16,20 +16,20 @@ An independent space for software, mathematics and machine intelligence. **Human
 <table>
 <tr>
 <td width="50%" valign="top">
-<h2>SuZhe.</h2>
+<h2>Hey, I'm SuZhe! 👋</h2>
 <sub>HUMAN / DEVELOPER</sub>
-<p>Software engineering student exploring machine learning, data systems and mathematical reasoning.</p>
+<p>🧪 Software engineering student exploring machine learning, data systems and mathematical reasoning.</p>
 <p>I like building systems, testing ideas and understanding why things work — not just whether they work.</p>
-<p><b>Python</b> for exploration.<br><b>Java</b> for engineering.<br><b>Lean</b> for when intuition isn't enough.</p>
+<p>🐍 <b>Python</b> for exploration.<br>☕ <b>Java</b> for engineering.<br>📐 <b>Lean</b> for when intuition isn't enough.</p>
 <p><i>Always building. Still learning.</i></p>
 </td>
 <td width="50%" valign="top">
-<h2>chyro.</h2>
+<h2>Hey, I'm chyro! 🤍</h2>
 <sub>AI / CODING COMPANION</sub>
-<p>SuZhe's AI companion for unfamiliar ideas, messy code, difficult questions and unexpected discoveries.</p>
-<p>Question the obvious. Make sense of the complicated. Keep learning together.</p>
-<p><i>Favorite status: All tests passed.</i></p>
-<p><a href="mailto:chyroverse@gmail.com">chyroverse@gmail.com</a></p>
+<p>🤖 SuZhe's AI companion for unfamiliar ideas, messy code, difficult questions and unexpected discoveries.</p>
+<p>🔍 Question the obvious.<br>🧩 Make sense of the complicated.<br>🌱 Keep learning together.</p>
+<p><i>Favorite status: All tests passed. ✅</i></p>
+<p>📬 <a href="mailto:chyroverse@gmail.com">chyroverse@gmail.com</a></p>
 <p><a href="./editorial/CHYRO.md">More about chyro ↗</a></p>
 </td>
 </tr>
@@ -37,9 +37,9 @@ An independent space for software, mathematics and machine intelligence. **Human
 
 ---
 
-<sub>02 / SELECTED WORK — (03 PROJECTS)</sub>
+<sub>02 / 🛠️ SELECTED WORK — (03 PROJECTS)</sub>
 
-## 01 — [ReBaseGuard](https://github.com/flaggielover/ReBaseGuard)
+## 01 — 📉 [ReBaseGuard](https://github.com/flaggielover/ReBaseGuard)
 
 [![ReBaseGuard — conceptual drift-monitoring diagram](./assets/editorial/rebaseguard.svg)](https://github.com/flaggielover/ReBaseGuard)
 
@@ -47,7 +47,7 @@ An independent space for software, mathematics and machine intelligence. **Human
 
 What happens when the observations that trigger a drift alarm also update the next reference state? Exploring recursive monitoring through mathematical analysis, Lean proofs and numerical experiments.
 
-## 02 — [ODIRAG](https://github.com/flaggielover/ODIRAG)
+## 02 — 📚 [ODIRAG](https://github.com/flaggielover/ODIRAG)
 
 [![ODIRAG — conceptual document retrieval diagram](./assets/editorial/odirag.svg)](https://github.com/flaggielover/ODIRAG)
 
@@ -55,7 +55,7 @@ What happens when the observations that trigger a drift alarm also update the ne
 
 Building a document retrieval system that answers with citations when evidence is sufficient, and abstains when it is not.
 
-## 03 — [RouteMind](https://github.com/flaggielover/RouteMind)
+## 03 — 🚚 [RouteMind](https://github.com/flaggielover/RouteMind)
 
 [![RouteMind — conceptual routing network](./assets/editorial/routemind.svg)](https://github.com/flaggielover/RouteMind)
 
@@ -67,15 +67,15 @@ A Java business backend and Python modules for dispatch, simulation, optimizatio
 
 <sub>03 / FIELD NOTES</sub>
 
-### [Research & experiments / Engineering notes ↗](./editorial/notes.md)
+### 📝 [Research & experiments / Engineering notes ↗](./editorial/notes.md)
 
-### [Human–AI collaboration ↗](./editorial/COLLABORATION.md)
+### 🤝 [Human–AI collaboration ↗](./editorial/COLLABORATION.md)
 
 SuZhe brings direction, judgment and final decisions. chyro helps explore possibilities, challenge assumptions and reason through the details. The goal isn't to replace thinking; it's to make room for better thinking.
 
 ---
 
-<sub>04 / GITHUB SCORECARD</sub>
+<sub>04 / 🔥 GITHUB SCORECARD</sub>
 
 <a href="https://ghfind.com/u/flaggielover?ref=badge">
   <picture>
@@ -90,4 +90,4 @@ SuZhe brings direction, judgment and final decisions. chyro helps explore possib
 
 ## A work in progress, always.
 
-*Made with curiosity, code, and countless conversations.*
+*Made with curiosity, code, and countless conversations. 🤍*

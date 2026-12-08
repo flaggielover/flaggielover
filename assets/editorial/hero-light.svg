@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="570" viewBox="0 0 1200 570" role="img" aria-labelledby="title desc">
-<title id="title">SuZhe × chyro</title><desc id="desc">Independent practice. Different minds, shared curiosity. Engineering, research, curiosity.</desc>
-<rect width="1200" height="570" fill="#F4F1EA"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610" role="img" aria-labelledby="title desc">
+<title id="title">SuZhe × chyro</title><desc id="desc">Independent practice. Engineering, research, curiosity. Human and AI.</desc>
+<rect width="1200" height="610" fill="#F4F1EA"/>
 <g font-family="Arial, Helvetica, sans-serif" fill="#151515">
-<text x="50" y="56" font-size="21" font-weight="700" letter-spacing="2">INDEPENDENT PRACTICE</text><text x="1150" y="56" font-size="21" text-anchor="end">2026 / INDEX 001</text>
-<path d="M50 80H1150M50 492H1150" stroke="#151515" stroke-width="2"/>
-<text x="36" y="263" font-size="253" font-weight="700" letter-spacing="-15">SuZhe</text>
-<text x="36" y="467" font-size="245" font-weight="700" letter-spacing="-14">×chyro</text>
-<rect x="952" y="299" width="198" height="167" fill="#BD382B"/>
-<path d="M990 427L1112 337M1047 337H1112V400M990 369V427H1054" stroke="#F4F1EA" stroke-width="10" fill="none"/>
-<text x="50" y="530" font-size="21" font-weight="700" letter-spacing="2">ENGINEERING. RESEARCH. CURIOSITY.</text><text x="1150" y="530" text-anchor="end" font-size="21">HUMAN + AI</text>
+<text x="52" y="56" font-size="21" font-weight="700" letter-spacing="2">INDEPENDENT PRACTICE</text><text x="1148" y="56" font-size="21" text-anchor="end">2026 / INDEX 001</text>
+<path d="M52 82H1148M52 530H1148" stroke="#151515" stroke-width="2"/>
+<text x="48" y="272" font-size="218" font-weight="700" letter-spacing="-10" textLength="746" lengthAdjust="spacingAndGlyphs">SuZhe</text>
+<text x="48" y="464" font-size="218" font-weight="700" letter-spacing="-10" textLength="746" lengthAdjust="spacingAndGlyphs">×chyro</text>
+<path d="M890 116V502" stroke="#151515" stroke-width="1.5" opacity=".3"/>
+<rect x="942" y="304" width="206" height="174" fill="#BD382B"/>
+<path d="M984 437L1106 345M1042 345H1106V409M984 373V437H1048" stroke="#F4F1EA" stroke-width="9" fill="none"/>
+<text x="52" y="572" font-size="20" font-weight="700" letter-spacing="1.5">ENGINEERING. RESEARCH. CURIOSITY.</text><text x="1148" y="572" text-anchor="end" font-size="20">HUMAN + AI</text>
 </g></svg>
