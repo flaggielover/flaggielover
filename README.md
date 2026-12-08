@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial/hero-dark.svg">
-  <img src="./assets/editorial/hero-light.svg" alt="SuZhe × chyro — independent practice; engineering, research, curiosity" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial/v1.2/hero-dark.svg">
+  <img src="./assets/editorial/v1.2/hero-light.svg" alt="SuZhe × chyro — independent practice; engineering, research, curiosity" width="100%">
 </picture>
 
 <sub>00 / INTRODUCTION</sub>
@@ -41,7 +41,7 @@ An independent space for software, mathematics and machine intelligence. **Human
 
 ## 01 — 📉 [ReBaseGuard](https://github.com/flaggielover/ReBaseGuard)
 
-[![ReBaseGuard — conceptual drift-monitoring diagram](./assets/editorial/rebaseguard.svg)](https://github.com/flaggielover/ReBaseGuard)
+[![ReBaseGuard — conceptual drift-monitoring diagram](./assets/editorial/v1.2/rebaseguard.svg)](https://github.com/flaggielover/ReBaseGuard)
 
 **Statistical drift · Formal verification · Numerical experiments**
 
@@ -49,7 +49,7 @@ What happens when the observations that trigger a drift alarm also update the ne
 
 ## 02 — 📚 [ODIRAG](https://github.com/flaggielover/ODIRAG)
 
-[![ODIRAG — conceptual document retrieval diagram](./assets/editorial/odirag.svg)](https://github.com/flaggielover/ODIRAG)
+[![ODIRAG — conceptual document retrieval diagram](./assets/editorial/v1.2/odirag.svg)](https://github.com/flaggielover/ODIRAG)
 
 **Document intelligence · Hybrid retrieval · Grounded RAG**
 
@@ -57,7 +57,7 @@ Building a document retrieval system that answers with citations when evidence i
 
 ## 03 — 🚚 [RouteMind](https://github.com/flaggielover/RouteMind)
 
-[![RouteMind — conceptual routing network](./assets/editorial/routemind.svg)](https://github.com/flaggielover/RouteMind)
+[![RouteMind — conceptual routing network](./assets/editorial/v1.2/routemind.svg)](https://github.com/flaggielover/RouteMind)
 
 **Dispatch simulation · Route optimization · Software engineering**
 
