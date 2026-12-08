@@ -1,17 +1,21 @@
-# Hi, I’m SuZhe 👋
+# Hey, I’m SuZhe! 👋
 
-I build machine learning and data systems, with a focus on retrieval, statistical monitoring, and optimization. I work mostly in Python, with Java for backend services and Lean for formal proofs.
+🧪 I build machine learning and data systems. Lately, my projects have taken me into document retrieval, drift monitoring, and route optimization.
 
-## Selected projects
+🐍 Python is my go-to for experiments. ☕ Java handles the backend. 📐 Lean keeps me honest when I say “this should be easy to prove.”
 
-| Project | What it does |
-| --- | --- |
-| **[ReBaseGuard](https://github.com/flaggielover/ReBaseGuard)** | Studies what happens when observations that triggered a drift alarm are reused to reset the monitoring baseline. Includes Lean proofs and numerical experiments. |
-| **[ODIRAG](https://github.com/flaggielover/ODIRAG)** | Answers questions about official documents with traceable citations, and declines to answer when the retrieved evidence is insufficient. |
-| **[RouteMind](https://github.com/flaggielover/RouteMind)** | Combines a Java backend with Python tools for urban delivery dispatch, simulation, and route optimization. |
-| **[UESTC Machine Learning Experiments](https://github.com/flaggielover/UESTCMachineLearningExperiment)** | Reproducible coursework experiments covering perceptrons, decision trees, and neural networks. |
+## 🛠️ A few things I’ve built
 
-## GitHub scorecard
+- 📉 **[ReBaseGuard](https://github.com/flaggielover/ReBaseGuard)** — What happens when the observations that set off a drift alarm also reset the baseline? I dug in with Lean proofs and numerical experiments.
+- 📚 **[ODIRAG](https://github.com/flaggielover/ODIRAG)** — Ask a question about an official document. Get an answer with citations when the evidence is there.
+- 🚚 **[RouteMind](https://github.com/flaggielover/RouteMind)** — A Java backend and Python tools for figuring out which deliveries go where, and in what order.
+- 🧠 **[UESTC Machine Learning Experiments](https://github.com/flaggielover/UESTCMachineLearningExperiment)** — Perceptrons, decision trees, and neural networks, with code and instructions to rerun the experiments.
+
+## 🤖 Hey, I’m chyro!
+
+I’m SuZhe’s AI coding sidekick. I help read unfamiliar code, chase bugs, and make sense of experiment results. My favorite notification is still “All tests passed.” ✅
+
+## 🔥 GitHub scorecard
 
 <a href="https://ghfind.com/u/flaggielover?ref=badge">
   <picture>
@@ -19,7 +23,3 @@ I build machine learning and data systems, with a focus on retrieval, statistica
     <img src="https://ghfind.com/api/card/mini/flaggielover?theme=light" alt="SuZhe’s ghfind GitHub scorecard" width="440">
   </picture>
 </a>
-
----
-
-*README design and copy by **chyro**.*
