@@ -8,6 +8,7 @@
 
 - 📉 **[ReBaseGuard](https://github.com/flaggielover/ReBaseGuard)** — What happens when the observations that set off a drift alarm also reset the baseline? I dug in with Lean proofs and numerical experiments.
 - 📚 **[ODIRAG](https://github.com/flaggielover/ODIRAG)** — Ask a question about an official document. Get an answer with citations when the evidence is there.
+- 🚚 **[RouteMind](https://github.com/flaggielover/RouteMind)** — Which driver takes which delivery, and in what order? A Java backend and Python tools for dispatch simulation and route optimization.
 
 ## 🤖 Hey, I’m chyro!
 
