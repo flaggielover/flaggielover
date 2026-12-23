@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="ArchFlow — ARCHITECTURAL DESIGN">
+  <rect width="1200" height="320" fill="#F4F1EA"/>
+  <rect x="760" width="440" height="320" fill="#BD382B"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#151515">
+    <text x="48" y="47" font-size="19" letter-spacing="2" font-weight="700">SELECTED WORK / 04</text>
+    <path d="M48 64H712" stroke="#151515" opacity=".6"/>
+    <text x="48" y="175" font-size="64" letter-spacing="-2" font-weight="700">ArchFlow</text>
+    <text x="50" y="220" font-size="22" letter-spacing="1">ARCHITECTURAL DESIGN</text>
+    <path d="M50 267H112" stroke="#BD382B" stroke-width="6"/>
+    <text x="710" y="278" text-anchor="end" font-size="28">↗</text>
+  </g>
+  <g transform="translate(980 144)" fill="none" stroke="#F4F1EA" stroke-linejoin="round">
+    <g stroke-width="2" opacity=".55" stroke-dasharray="6 7">
+      <path d="M-152 24V56M152 44V76M24 112V144"/>
+      <path d="M-152 56 24 144 152 76"/>
+    </g>
+    <g stroke-width="4">
+      <path d="M-152-32-24-100 152-12 24 56Z" fill="#F4F1EA" fill-opacity=".12"/>
+      <path d="M-152-32V24L24 112 152 44V-12M24 56V112"/>
+      <path d="M-100-60 76 28M-48-87 128 1M-61 13 67-55"/>
+      <path d="M-110 45V7L-66 29V67M-45 59V39L4 63.5V83.5ZM51 97.7V60L86 41.4V79.1"/>
+      <path d="M-88 18V56M-21 51V71"/>
+    </g>
+  </g>
+</svg>
