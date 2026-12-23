@@ -37,7 +37,7 @@ An independent space for software, mathematics and machine intelligence. **Human
 
 ---
 
-<sub>02 / 🛠️ SELECTED WORK — (03 PROJECTS)</sub>
+<sub>02 / 🛠️ SELECTED WORK — (04 PROJECTS)</sub>
 
 ## 01 — 📉 [ReBaseGuard](https://github.com/flaggielover/ReBaseGuard)
 
@@ -62,6 +62,14 @@ Building a document retrieval system that answers with citations when evidence i
 **Dispatch simulation · Route optimization · Software engineering**
 
 A Java business backend and Python modules for dispatch, simulation, optimization and benchmarking.
+
+## 04 — 📐 [ArchFlow](https://github.com/flaggielover/ArchFlow)
+
+[![ArchFlow — axonometric study of a residential design](./assets/editorial/v1.2/archflow.svg)](https://github.com/flaggielover/ArchFlow)
+
+**Multimodal AI · Parametric design · CAD**
+
+Can an AI render change the facade without moving a window? My software engineering capstone explores how to trace design changes across generated images, floor plans and 3D models.
 
 ---
 
